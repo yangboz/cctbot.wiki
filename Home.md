@@ -22,3 +22,14 @@ Gekko comes with some example strategies (which implement a single indicator). B
 ## Automated Trading platform #
 
 https://gekko.wizb.it/docs/introduction/about_gekko.html
+
+1.Abucoins: https://abucoins.com/
+
+2.ACX: http://www.acx.com/
+
+3.ANX.v2: https://apiary.io/
+
+4.Bibox: https://www.bibox.com/
+
+
+https://github.com/knowm/XChange
